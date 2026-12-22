@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Смешарики. Спорт — Притяжение земли</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ТУМАН ПОВЕРХ ВСЕГО САЙТА -->
+<div class="fog-overlay" aria-hidden="true">
+  <span class="mist m1"></span>
+  <span class="mist m2"></span>
+  <span class="mist m3"></span>
+  <span class="mist m4"></span>
+  <span class="mist m5"></span>
+  <span class="mist m6"></span>
+</div>
+
+<!-- ФОН НЕБЕС + ДРЕЙФУЮЩИЕ ОБЛАКА -->
+<div class="sky">
+  <span class="cloud c1"></span>
+  <span class="cloud c2"></span>
+  <span class="cloud c3"></span>
+  <span class="cloud c4"></span>
+  <span class="cloud c5"></span>
+</div>
+
+<!-- ШАПКА-ПОСТЕР -->
+<header class="poster">
+  <div class="card poster-card">
+    <div class="corner tl">СЕРИЯ 01</div>
+    <div class="corner tr">200+ ЧАСОВ<br>ТРЕНИРОВОК</div>
+    <div class="poster-top">проект «смешарики. спорт»</div>
+
+    <h1 class="title">
+      <span class="t-orange">ПРИТЯЖЕНИЕ</span>
+      <span class="t-blue">ЗЕМЛИ</span>
+    </h1>
+
+    <div class="orbit-wrap">
+      <svg class="orbit" viewBox="0 0 600 300" preserveAspectRatio="none">
+        <ellipse cx="300" cy="150" rx="280" ry="120" fill="none" stroke="var(--orange)" stroke-width="1.5" opacity="0.6"/>
+        <ellipse cx="300" cy="150" rx="280" ry="120" fill="none" stroke="var(--blue)" stroke-width="1.5" opacity="0.6" transform="rotate(60 300 150)"/>
+      </svg>
+      <div class="hero-img" style="background-image:url('https://startimg.ru/unsafe/1200x630/filters:format(webp)/25cb16845f464b16a933180dfcc526b1/packshot_15x')"></div>
+      <i class="spark s1">+</i><i class="spark s2">✦</i><i class="spark s3">+</i><i class="spark s4">✦</i>
+    </div>
+    <div class="poster-bottom">мораль: не сдавайся — наращивай нагрузку</div>
+  </div>
+</header>
+
+<!-- БЕГУЩАЯ СТРОКА -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>тяжёлая атлетика</span><i>◆</i>
+    <span>постепенный вес</span><i>◆</i>
+    <span>плато</span><i>◆</i>
+    <span>регулярность</span><i>◆</i>
+    <span>преодоление</span><i>◆</i>
+    <span>тяжёлая атлетика</span><i>◆</i>
+    <span>постепенный вес</span><i>◆</i>
+    <span>плато</span><i>◆</i>
+    <span>регулярность</span><i>◆</i>
+    <span>преодоление</span><i>◆</i>
+  </div>
+</div>
+
+<!-- ТУМАН -->
+<div class="fog"><span class="cloud f1"></span><span class="cloud f2"></span><span class="cloud f3"></span></div>
+
+<!-- БЛОК 1: ПРОБЛЕМА -->
+<section class="block">
+  <div class="card blue-card">
+    <svg class="spiral" viewBox="0 0 80 120"><path d="M40 10 C10 30 70 50 40 70 C10 90 70 110 40 110" fill="none" stroke="#fff" stroke-width="2" opacity="0.7"/></svg>
+    <div class="tag tag-orange">глава 1</div>
+    <h2 class="h2-light">Проблема Кар-Карыча</h2>
+    <p class="lead">
+      Ворон с недоумением смотрит, как <b>Копатыч</b> без труда поднимает тяжёлые гири,
+      тогда как сам Кар-Карыч не справляется даже с самыми лёгкими гантелями.
+    </p>
+    <p class="quote">«Почему у медведя всё получается, а у меня — нет?»</p>
+    <div class="tag-row">
+      <span class="tag tag-cream">лёгкие гантели</span>
+      <span class="tag tag-blue">тяжёлые гири</span>
+    </div>
+  </div>
+</section>
+
+<div class="fog flip"><span class="cloud f1"></span><span class="cloud f2"></span><span class="cloud f3"></span></div>
+
+<!-- БЛОК 2: СОВЕТ -->
+<section class="block">
+  <div class="card img-card" style="--img:url('https://avatars.dzeninfra.ru/get-zen_doc/271828/pub_66609652d998fc49851952c2_668a864abf000b1123c03a0a/scale_1200')">
+    <div class="tag tag-orange">глава 2</div>
+    <h2>Мудрый совет Копатыча</h2>
+    <p class="lead">
+      Медведь объясняет простой закон тяжёлой атлетики: нагрузку наращивают
+      <b>постепенно</b> — с каждой тренировкой вес снаряда понемногу увеличивают.
+    </p>
+    <div class="tip">
+      Занимайся регулярно. Как только мышцы привыкнут к текущему весу —
+      смело повышай его ещё на шаг.
+    </div>
+  </div>
+</section>
+
+<div class="fog"><span class="cloud f1"></span><span class="cloud f2"></span><span class="cloud f3"></span></div>
+
+<!-- БЛОК 3: ПЛАТО -->
+<section class="block">
+  <div class="card img-card dark" style="--img:url('https://avatars.mds.yandex.net/i?id=10575fb8913b1aad027a5aad64a55ca3_l-4935624-images-thumbs&n=13')">
+    <div class="tag tag-blue">глава 3</div>
+    <h2 class="h2-light">Загадочное «плато»</h2>
+    <p class="lead light">
+      Копатыч признаётся: у него самого уже <b>два года</b> не получается поднять штангу.
+      Наступило плато — момент, когда больший вес не даётся, несмотря на все усилия.
+    </p>
+    <div class="barrier">
+      <span class="barrier-line"></span>
+      <span class="barrier-text">плато</span>
+      <span class="barrier-line"></span>
+    </div>
+    <p class="lead light">
+      Но медведь не сдаётся и подбадривает друга: «До плато ещё далеко — тренируйся!»
+    </p>
+  </div>
+</section>
+
+<div class="fog flip"><span class="cloud f1"></span><span class="cloud f2"></span><span class="cloud f3"></span></div>
+
+<!-- БЛОК 4: ТРЕНИРОВКИ -->
+<section class="block">
+  <div class="card">
+    <div class="tag tag-orange">глава 4</div>
+    <h2>Тренировки вместе</h2>
+    <p class="lead">
+      Друзья начинают заниматься бок о бок. Постепенно Кар-Карыч поднимает всё более
+      тяжёлые веса и догоняет Копатыча по силе.
+    </p>
+    <div class="sticker-cloud">
+      <span class="tag tag-blue rot1">10 кг</span>
+      <span class="tag tag-orange rot2">20 кг</span>
+      <span class="tag tag-cream rot3">30 кг</span>
+      <span class="tag tag-blue rot4">40 кг</span>
+      <span class="tag tag-orange rot5">50 кг</span>
+      <span class="tag tag-cream rot6">прогресс</span>
+      <span class="tag tag-blue rot7">регулярность</span>
+    </div>
+  </div>
+</section>
+
+<div class="fog"><span class="cloud f1"></span><span class="cloud f2"></span><span class="cloud f3"></span></div>
+
+<!-- БЛОК 5: ПРОРЫВ И МОРАЛЬ -->
+<section class="block">
+  <div class="card img-card" style="--img:url('https://www.1c-interes.ru/upload/resize_src/1e/1e5d479221004601e416a09412652f9e.jpg')">
+    <div class="tag tag-orange">глава 5</div>
+    <h2>Прорыв</h2>
+    <p class="lead">
+      Когда Кар-Карыч упирается в новый, особенно тяжёлый вес, Копатыч ради примера
+      берёт штангу — и поднимает её. Это тот самый снаряд, который медведь не мог
+      одолеть два года назад. Осознав это, Копатыч чувствует огромное облегчение.
+    </p>
+    <div class="moral">
+      <div class="moral-title">мораль серии</div>
+      <p>Важно не сдаваться и постепенно наращивать нагрузку — даже когда кажется,
+      что дальше двигаться невозможно.</p>
+    </div>
+  </div>
+</section>
+
+<div class="fog flip"><span class="cloud f1"></span><span class="cloud f2"></span><span class="cloud f3"></span></div>
+
+<!-- БЛОК 6: ИНТЕРАКТИВ -->
+<section class="block">
+  <div class="card game-card">
+    <div class="tag tag-blue">интерактив</div>
+    <h2>Нарасти вес</h2>
+    <p class="lead">
+      Помоги Кар-Карычу пройти путь от лёгких гантелей до победной штанги.
+      Нажимай на снаряд — вес растёт. На отметке плато будет тяжело, но не сдавайся.
+    </p>
+
+    <div class="game-stats">
+      <div class="stat"><span class="stat-k">вес сейчас</span><span class="stat-v" id="curW">0</span></div>
+      <div class="stat"><span class="stat-k">цель</span><span class="stat-v">100</span></div>
+      <div class="stat"><span class="stat-k">этап</span><span class="stat-v" id="lvl">новичок</span></div>
+    </div>
+
+    <div class="track">
+      <div class="track-fill" id="fill"></div>
+      <div class="track-plateau" id="plateauMark"><span>плато</span></div>
+    </div>
+
+    <div class="barbell" id="barbell" role="button" tabindex="0" aria-label="Поднять штангу">
+      <span class="plate"></span>
+      <span class="bar"></span>
+      <span class="plate"></span>
+    </div>
+
+    <button class="lift" id="liftBtn">поднять штангу</button>
+    <p class="msg" id="msg">Нажми на штангу или кнопку, чтобы начать тренировку.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="card footer-card">
+    <span class="tag tag-orange">смешарики. спорт</span>
+    <p>притяжение земли — серия о том, как победить плато</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
